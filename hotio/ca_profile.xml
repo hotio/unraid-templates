@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Maintainer>
-  <Icon>https://hotio.dev/webhook-avatars/hotio.png</Icon>
+  <Icon>https://raw.githubusercontent.com/hotio/unraid-templates/master/images/shared-hotio-icon.png</Icon>
   <Profile>
     I maintain a few docker images (Ubuntu or Alpine based) and try to deliver incredibly fast updates, all automated and tested before pushing them into the world.
   </Profile>

@@ -19,7 +19,7 @@
   <Category>Downloaders: MediaApp:Video</Category>
   <ExtraSearchTerms>wireguard vpn arr privoxy unbound pia proton torguard pullio game</ExtraSearchTerms>
   <TemplateURL>false</TemplateURL>
-  <Icon>https://hotio.dev/webhook-avatars/tautulli.png</Icon>
+  <Icon>https://raw.githubusercontent.com/hotio/unraid-templates/master/images/tautulli-icon.png</Icon>
   <Overview>WireGuard VPN, Privoxy and Unbound built-in! Keep an eye on your Plex users.</Overview>
   <Requires>Don't forget to click **Show more settings...** for all **Variables**! If you do not use the VPN feature, you can remove all VPN related **Variables** and **Extra Parameters** (turn on **ADVANCED VIEW**).</Requires>
   <Description/>
