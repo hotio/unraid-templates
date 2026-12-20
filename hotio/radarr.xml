@@ -23,7 +23,7 @@
   <Category>Downloaders: MediaApp:Video</Category>
   <ExtraSearchTerms>wireguard vpn arr privoxy unbound pia proton torguard pullio game</ExtraSearchTerms>
   <TemplateURL>false</TemplateURL>
-  <Icon>https://hotio.dev/webhook-avatars/radarr.png</Icon>
+  <Icon>https://raw.githubusercontent.com/hotio/unraid-templates/master/images/radarr-icon.png</Icon>
   <Overview>WireGuard VPN, Privoxy and Unbound built-in! Like Sonarr, but for movies.</Overview>
   <Requires>Don't forget to click **Show more settings...** for all **Variables**! If you do not use the VPN feature, you can remove all VPN related **Variables** and **Extra Parameters** (turn on **ADVANCED VIEW**).</Requires>
   <Description/>
